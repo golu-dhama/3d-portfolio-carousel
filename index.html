@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <title>Document</title>
+</head>
+<body>
+
+  <div class="header">
+
+  <h1>AZAD <span style="color: #00ff5ebd">DHAMA</span></h1>
+
+  <p>
+    Hi! I'm Azad Dhama – a passionate developer building creative web experiences.  
+    Explore my projects through this interactive 3D carousel.
+  </p>
+
+ <div class="github-wrapper">
+  <div class="github-box">
+    <i class="fab fa-github"></i>
+    <a href="https://github.com/golu-dhama" target="_blank">
+        github.com/golu-dhama
+    </a>
+  </div>
+</div>
+
+
+</div>
+
+  <div class="scene">
+    <div class="carousel" id="carousel">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-badge">1</div>
+
+        <div class="image-box">
+          <img src="images/golu_pic1.jpg" alt="Card Image 1">
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-badge">2</div>
+
+        <div class="image-box">
+          <img src="images/golu-pic.jpg" alt="Card Image 2">
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-badge">3</div>
+
+        <div class="image-box">
+          <img src="images/golu_pic2.jpg" alt="Card Image 3">
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="nav-btn" id="prev-btn">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    
+    <div class="counter">
+      <span id="current">1</span>/<span id="total">3</span>
+    </div>
+    
+    <button class="nav-btn" id="next-btn">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <div class="indicators" id="indicators">
+    <div class="indicator active" data-index="0"></div>
+    <div class="indicator" data-index="1"></div>
+    <div class="indicator" data-index="2"></div>
+  </div>
+
+  <div class="footer">
+  <p>Built with passion by <span class="footer-name">Azad Dhama</span> | Interactive 3D Portfolio Showcase</p>
+</div>
+
+
+<script src="logic.js"></script>
+</body>
+</html>
