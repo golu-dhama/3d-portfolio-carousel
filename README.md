@@ -6,7 +6,7 @@ A premium interactive 3D rotating carousel to showcase portfolio images with smo
 
 ## 🚀 Live Demo
 
-👉 [View Live Demo](https://your-live-demo-link.com)
+👉 [View Live Demo](https://golu-dhama.github.io/3d-portfolio-carousel/)
 
 
 ---
@@ -77,7 +77,8 @@ project-folder/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/3d-portfolio-carousel.git
+git clone https://github.com/golu-dhama/3d-portfolio-carousel.git
+
 ```
 
 2. Open the project folder
@@ -106,3 +107,4 @@ git clone https://github.com/your-username/3d-portfolio-carousel.git
 ## 📜 License
 
 This project is open source and available under the MIT License.
+
